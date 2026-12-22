@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inhouse Ranking</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif}
+  body{background:#08040f;color:#fff;min-height:100vh;
+    background-image:radial-gradient(circle at 50% -10%,#5b21b6 0%,#1a0b2e 38%,#08040f 70%)}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;
+    border-bottom:1px solid #4c1d95;background:#0d0618cc;position:sticky;top:0}
+  .logo{font-weight:900;font-size:22px;letter-spacing:1px}.logo span{color:#a855f7}
+  .menu{color:#d8b4fe;font-size:14px;display:flex;gap:20px}
+  .menu b{color:#fff;border-bottom:2px solid #a855f7;padding-bottom:4px}
+  .wrap{max-width:1020px;margin:0 auto;padding:34px 14px 50px}
+  header{text-align:center}
+  h1{font-size:52px;font-weight:900;letter-spacing:2px;line-height:1}
+  h1 span{color:#a855f7;text-shadow:0 0 28px #a855f7}
+  .sub{color:#c4b5fd;letter-spacing:5px;font-size:12px;margin-top:10px}
+  .live{display:inline-block;margin-top:16px;background:#1e1033;border:1px solid #7c3aed;
+    color:#e9d5ff;padding:7px 16px;border-radius:999px;font-size:13px}
+  .dot{color:#4ade80}
+  .podium{display:flex;align-items:flex-end;justify-content:center;gap:16px;margin:42px 0 10px}
+  .slot{width:31%;text-align:center}
+  .slot.first{width:36%}
+  .card{background:linear-gradient(180deg,#2a1250,#150826);border:1px solid #7c3aed;border-radius:20px;
+    padding:22px 10px 16px;box-shadow:0 18px 40px #00000088}
+  .first .card{border-color:#facc15;box-shadow:0 0 42px #7c3aed99;padding-top:30px}
+  .medal{font-size:30px}
+  .avatar{width:78px;height:78px;border-radius:50%;margin:8px auto;object-fit:cover;
+    border:3px solid #a855f7;background:#2e1065}
+  .first .avatar{width:100px;height:100px;border-color:#facc15}
+  .name{font-size:22px;font-weight:900;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .mmr{color:#d8b4fe;font-weight:800;margin-top:4px}
+  .stats{color:#a1a1aa;font-size:13px;margin-top:5px}
+  .pedestal{margin-top:12px;background:linear-gradient(180deg,#6d28d9,#2e1065);border-radius:12px 12px 0 0;
+    font-size:34px;font-weight:900;padding:12px;color:#e9d5ff}
+  .slot:nth-child(1) .pedestal{height:74px}
+  .slot:nth-child(2) .pedestal{height:112px;background:linear-gradient(180deg,#f59e0b,#92400e)}
+  .slot:nth-child(3) .pedestal{height:56px}
+  .toolbar{display:flex;gap:10px;margin:28px 0 14px}
+  .toolbar input{flex:1;background:#150826;border:1px solid #6d28d9;color:#fff;
+    border-radius:12px;padding:13px 16px;font-size:15px;outline:none}
+  table{width:100%;border-collapse:collapse;background:#120722;border:1px solid #4c1d95;border-radius:18px;overflow:hidden}
+  th{background:#2e1065;color:#d8b4fe;text-align:left;padding:15px;font-size:12px;letter-spacing:1px}
+  td{padding:14px 15px;border-top:1px solid #2a1250;vertical-align:middle}
+  tr:hover td{background:#1e1033}
+  .rank{font-weight:900;color:#a855f7;font-size:19px}
+  .player{display:flex;align-items:center;gap:12px;font-weight:800}
+  .mini{width:40px;height:40px;border-radius:50%;object-fit:cover;background:#2e1065}
+  .win{color:#4ade80;font-weight:700}.loss{color:#f87171;font-weight:700}
+  .bar{height:7px;background:#2e1065;border-radius:99px;overflow:hidden;width:90px;margin-top:5px}
+  .bar i{display:block;height:100%;background:linear-gradient(90deg,#a855f7,#4ade80)}
+  footer{text-align:center;color:#71717a;margin-top:22px;font-size:13px}
+  @media(max-width:640px){h1{font-size:36px}.menu{display:none}.name{font-size:17px}
+    th,td{padding:11px 7px;font-size:13px}.bar{display:none}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="logo">⚡ INHOUSE <span>RANKING</span></div>
+  <div class="menu"><b>Ranking</b></div>
+</nav>
+
+<div class="wrap">
+  <header>
+    <h1>INHOUSE<br><span>RANKING</span></h1>
+    <div class="sub">TEMPORADA 1 · SOLO LOS MEJORES</div>
+    <div class="live"><span class="dot">●</span> <span id="estado">Cargando ranking...</span></div>
+  </header>
+
+  <section class="podium" id="podium"></section>
+
+  <div class="toolbar">
+    <input id="buscar" placeholder="🔍 Buscar jugador...">
+  </div>
+
+  <table>
+    <thead><tr><th>#</th><th>Jugador</th><th>MMR</th><th>G</th><th>P</th><th>Winrate</th></tr></thead>
+    <tbody id="tabla"></tbody>
+  </table>
+  <footer>Se actualiza solo después de cada partida</footer>
+</div>
+
+<script>
+let jugadores = [];
+
+function avatarUrl(j) {
+  if (j.avatar) return `https://cdn.discordapp.com/avatars/${j.id}/${j.avatar}.png?size=128`;
+  const idx = Number((BigInt(j.id) >> 22n) % 6n);
+  return `https://cdn.discordapp.com/embed/avatars/${idx}.png`;
+}
+function wr(j) {
+  const t = j.wins + j.losses;
+  return t ? Math.round(j.wins / t * 100) : 0;
+}
+
+async function cargar() {
+  try {
+    const r = await fetch("mmr.json?t=" + Date.now());
+    const data = await r.json();
+    jugadores = Object.entries(data)
+      .map(([id, p]) => ({ id, ...p }))
+      .sort((a, b) => b.mmr - a.mmr);
+    document.getElementById("estado").textContent =
+      "En vivo · " + jugadores.length + " jugadores";
+    renderPodio();
+    renderTabla("");
+  } catch (e) {
+    document.getElementById("estado").textContent = "No se pudo cargar el ranking";
+  }
+}
+
+function renderPodio() {
+  const medallas = ["🥇", "🥈", "🥉"];
+  const orden = [1, 0, 2].filter(i => jugadores[i]);
+  document.getElementById("podium").innerHTML = orden.map(i => {
+    const j = jugadores[i];
+    return `<div class="slot ${i === 0 ? "first" : ""}"><div class="card">
+      <div class="medal">${medallas[i]}</div>
+      <img class="avatar" src="${avatarUrl(j)}" alt="">
+      <div class="name">${j.name}</div>
+      <div class="mmr">${j.mmr} MMR</div>
+      <div class="stats">${j.wins}G - ${j.losses}P · ${wr(j)}% WR</div></div>
+      <div class="pedestal">${i + 1}</div></div>`;
+  }).join("");
+}
+
+function renderTabla(filtro) {
+  document.getElementById("tabla").innerHTML = jugadores
+    .map((j, i) => ({ ...j, pos: i + 1 }))
+    .filter(j => j.name.toLowerCase().includes(filtro.toLowerCase()))
+    .map(j => `<tr>
+      <td class="rank">${j.pos}</td>
+      <td><div class="player"><img class="mini" src="${avatarUrl(j)}" alt="">${j.name}</div></td>
+      <td><b>${j.mmr}</b></td>
+      <td class="win">${j.wins}</td>
+      <td class="loss">${j.losses}</td>
+      <td>${wr(j)}%<div class="bar"><i style="width:${wr(j)}%"></i></div></td>
+    </tr>`).join("");
+}
+
+document.getElementById("buscar").addEventListener("input", e => renderTabla(e.target.value));
+cargar();
+setInterval(cargar, 60000);
+</script>
+</body>
+</html>
