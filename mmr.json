@@ -1,8 +1,8 @@
 {
     "258969833171845131": {
         "name": "Rastas",
-        "mmr": 1500,
-        "wins": 1,
+        "mmr": 1516,
+        "wins": 2,
         "losses": 1,
         "avatar": "e3658dcabee386e0c19f9027fc217e3d"
     },
@@ -14,9 +14,9 @@
     },
     "690940702858805259": {
         "name": "Paiva",
-        "mmr": 1500,
+        "mmr": 1484,
         "wins": 1,
-        "losses": 1,
+        "losses": 2,
         "avatar": "fa211c79362804296dfcf9ca440c0676"
     },
     "407765737470558228": {
@@ -36,15 +36,15 @@
     "756305442149236866": {
         "name": "Magdi",
         "avatar": "7e473884f7594a239bea4841651c8038",
-        "mmr": 1532,
+        "mmr": 1516,
         "wins": 2,
-        "losses": 0
+        "losses": 1
     },
     "313165234321752065": {
         "name": "brokensoul",
         "avatar": "cc4cafccbc8a56001a48c092d7f16444",
-        "mmr": 1532,
-        "wins": 2,
+        "mmr": 1548,
+        "wins": 3,
         "losses": 0
     },
     "613553663558025266": {
@@ -64,15 +64,15 @@
     "420575007144542239": {
         "name": "fer",
         "avatar": "02eb52bb3544c3d7bcac235431fc3a74",
-        "mmr": 1500,
-        "wins": 1,
+        "mmr": 1516,
+        "wins": 2,
         "losses": 1
     },
     "588805520471752725": {
         "name": "R\u00e4cher",
         "avatar": "f2f25a00690e1d7b1099d34ee134e74a",
-        "mmr": 1468,
-        "wins": 0,
+        "mmr": 1484,
+        "wins": 1,
         "losses": 2
     },
     "817766778792181802": {
@@ -85,22 +85,29 @@
     "507302225232527370": {
         "name": "Chelsy bonny",
         "avatar": "ddab7b87fbd9f182715c42256d6bcda8",
-        "mmr": 1484,
+        "mmr": 1468,
         "wins": 0,
-        "losses": 1
+        "losses": 2
     },
     "218902060790317056": {
         "name": "Darkbringher",
         "avatar": "f3abbf80f1c66fc161bf5db895f91e8b",
-        "mmr": 1500,
-        "wins": 0,
+        "mmr": 1516,
+        "wins": 1,
         "losses": 0
     },
     "388026268383182860": {
         "name": "Jimbei",
         "avatar": "2be5b502e00e679366c9e61c977256a7",
-        "mmr": 1500,
+        "mmr": 1484,
         "wins": 0,
-        "losses": 0
+        "losses": 1
+    },
+    "210861593964052480": {
+        "name": "WISER",
+        "avatar": "f03f478f69833bcce579178ad9f05bf3",
+        "mmr": 1484,
+        "wins": 0,
+        "losses": 1
     }
 }
