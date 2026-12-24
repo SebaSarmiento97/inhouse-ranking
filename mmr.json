@@ -16,7 +16,8 @@
         "name": "Paiva",
         "mmr": 1500,
         "wins": 0,
-        "losses": 0
+        "losses": 0,
+        "avatar": "fa211c79362804296dfcf9ca440c0676"
     },
     "407765737470558228": {
         "name": "Mumbai",
@@ -28,6 +29,20 @@
     "303307327459688449": {
         "name": "Trumu",
         "avatar": "954b6c184764b99be23b9bb916c1b4c1",
+        "mmr": 1500,
+        "wins": 0,
+        "losses": 0
+    },
+    "756305442149236866": {
+        "name": "Magdi",
+        "avatar": "7e473884f7594a239bea4841651c8038",
+        "mmr": 1500,
+        "wins": 0,
+        "losses": 0
+    },
+    "313165234321752065": {
+        "name": "brokensoul",
+        "avatar": "cc4cafccbc8a56001a48c092d7f16444",
         "mmr": 1500,
         "wins": 0,
         "losses": 0
