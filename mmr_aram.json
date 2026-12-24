@@ -5,5 +5,19 @@
         "mmr": 1000,
         "wins": 0,
         "losses": 0
+    },
+    "690940702858805259": {
+        "name": "Paiva",
+        "avatar": "fa211c79362804296dfcf9ca440c0676",
+        "mmr": 1000,
+        "wins": 0,
+        "losses": 0
+    },
+    "303307327459688449": {
+        "name": "Trumu",
+        "avatar": "954b6c184764b99be23b9bb916c1b4c1",
+        "mmr": 1000,
+        "wins": 0,
+        "losses": 0
     }
 }
