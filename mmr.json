@@ -116,5 +116,12 @@
         "mmr": 1516,
         "wins": 1,
         "losses": 0
+    },
+    "224296396868681728": {
+        "name": "Blondie",
+        "avatar": "376e40f2bc999a2a4dec97a6fb8a3cd2",
+        "mmr": 1500,
+        "wins": 0,
+        "losses": 0
     }
 }
