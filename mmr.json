@@ -14,8 +14,8 @@
     },
     "690940702858805259": {
         "name": "Paiva",
-        "mmr": 1468,
-        "wins": 1,
+        "mmr": 1486,
+        "wins": 2,
         "losses": 3,
         "avatar": "fa211c79362804296dfcf9ca440c0676"
     },
@@ -29,8 +29,8 @@
     "303307327459688449": {
         "name": "Trumu",
         "avatar": "954b6c184764b99be23b9bb916c1b4c1",
-        "mmr": 1468,
-        "wins": 0,
+        "mmr": 1486,
+        "wins": 1,
         "losses": 2
     },
     "756305442149236866": {
@@ -50,8 +50,8 @@
     "613553663558025266": {
         "name": "naracamus",
         "avatar": "b6ceb2c0a34cef74d667ca285bfee17b",
-        "mmr": 1516,
-        "wins": 2,
+        "mmr": 1531,
+        "wins": 3,
         "losses": 1
     },
     "269656917884928000": {
@@ -71,8 +71,8 @@
     "588805520471752725": {
         "name": "R\u00e4cher",
         "avatar": "f2f25a00690e1d7b1099d34ee134e74a",
-        "mmr": 1500,
-        "wins": 2,
+        "mmr": 1516,
+        "wins": 3,
         "losses": 2
     },
     "817766778792181802": {
@@ -92,16 +92,16 @@
     "218902060790317056": {
         "name": "Darkbringher",
         "avatar": "f3abbf80f1c66fc161bf5db895f91e8b",
-        "mmr": 1532,
+        "mmr": 1514,
         "wins": 2,
-        "losses": 0
+        "losses": 1
     },
     "388026268383182860": {
         "name": "Jimbei",
         "avatar": "2be5b502e00e679366c9e61c977256a7",
-        "mmr": 1484,
+        "mmr": 1468,
         "wins": 0,
-        "losses": 1
+        "losses": 2
     },
     "210861593964052480": {
         "name": "WISER",
@@ -123,5 +123,33 @@
         "mmr": 1500,
         "wins": 0,
         "losses": 0
+    },
+    "523365470926143488": {
+        "name": "Luccio",
+        "avatar": "b8f22c7d466100c2d68643091faba98b",
+        "mmr": 1484,
+        "wins": 0,
+        "losses": 1
+    },
+    "473678747363442708": {
+        "name": "Maii",
+        "avatar": "6eabbbd2a7e2738f00a3fa79b9376249",
+        "mmr": 1516,
+        "wins": 1,
+        "losses": 0
+    },
+    "220054546892849152": {
+        "name": "Marian",
+        "avatar": "400e57a4dddcf666f2de5c9b685c1f7d",
+        "mmr": 1484,
+        "wins": 0,
+        "losses": 1
+    },
+    "383627842132639745": {
+        "name": "\ud835\ude72\ud835\ude82\ud835\ude81",
+        "avatar": "983dae1c0478aeb58c3e95eeab2a3cba",
+        "mmr": 1484,
+        "wins": 0,
+        "losses": 1
     }
 }
