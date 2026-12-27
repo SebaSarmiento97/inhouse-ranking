@@ -1,8 +1,8 @@
 {
     "258969833171845131": {
         "name": "Rastas",
-        "mmr": 2000,
-        "wins": 3,
+        "mmr": 2005,
+        "wins": 4,
         "losses": 1,
         "avatar": "e3658dcabee386e0c19f9027fc217e3d"
     },
@@ -14,9 +14,9 @@
     },
     "690940702858805259": {
         "name": "Paiva",
-        "mmr": 1471,
+        "mmr": 1461,
         "wins": 2,
-        "losses": 4,
+        "losses": 5,
         "avatar": "fa211c79362804296dfcf9ca440c0676"
     },
     "407765737470558228": {
@@ -43,16 +43,16 @@
     "313165234321752065": {
         "name": "brokensoul",
         "avatar": "cc4cafccbc8a56001a48c092d7f16444",
-        "mmr": 1562,
-        "wins": 4,
+        "mmr": 1576,
+        "wins": 5,
         "losses": 0
     },
     "613553663558025266": {
         "name": "naracamus",
         "avatar": "b6ceb2c0a34cef74d667ca285bfee17b",
-        "mmr": 1542,
+        "mmr": 1529,
         "wins": 5,
-        "losses": 2
+        "losses": 3
     },
     "269656917884928000": {
         "name": "!# Locu",
@@ -71,8 +71,8 @@
     "588805520471752725": {
         "name": "R\u00e4cher",
         "avatar": "f2f25a00690e1d7b1099d34ee134e74a",
-        "mmr": 1499,
-        "wins": 4,
+        "mmr": 1516,
+        "wins": 5,
         "losses": 4
     },
     "817766778792181802": {
@@ -92,9 +92,9 @@
     "218902060790317056": {
         "name": "Darkbringher",
         "avatar": "f3abbf80f1c66fc161bf5db895f91e8b",
-        "mmr": 1512,
+        "mmr": 1500,
         "wins": 3,
-        "losses": 2
+        "losses": 3
     },
     "388026268383182860": {
         "name": "Jimbei",
@@ -120,16 +120,16 @@
     "224296396868681728": {
         "name": "Blondie",
         "avatar": "376e40f2bc999a2a4dec97a6fb8a3cd2",
-        "mmr": 1455,
-        "wins": 0,
+        "mmr": 1474,
+        "wins": 1,
         "losses": 3
     },
     "523365470926143488": {
         "name": "Luccio",
         "avatar": "b8f22c7d466100c2d68643091faba98b",
-        "mmr": 1533,
+        "mmr": 1520,
         "wins": 3,
-        "losses": 1
+        "losses": 2
     },
     "473678747363442708": {
         "name": "Maii",
@@ -155,15 +155,15 @@
     "563921986913304577": {
         "name": "dobahkin",
         "avatar": "95851b7a233e8360c3e04bf4a782139d",
-        "mmr": 1517,
-        "wins": 1,
+        "mmr": 1533,
+        "wins": 2,
         "losses": 0
     },
     "301922863374532609": {
         "name": "Aguus1996",
         "avatar": "658db148165ed01c7efc103e18733985",
-        "mmr": 1517,
+        "mmr": 1505,
         "wins": 1,
-        "losses": 0
+        "losses": 1
     }
 }
