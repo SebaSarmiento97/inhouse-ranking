@@ -2,15 +2,15 @@
     "258969833171845131": {
         "name": "Rastas",
         "avatar": "e3658dcabee386e0c19f9027fc217e3d",
-        "mmr": 1500,
-        "wins": 0,
+        "mmr": 1516,
+        "wins": 1,
         "losses": 0
     },
     "690940702858805259": {
         "name": "Paiva",
         "avatar": "fa211c79362804296dfcf9ca440c0676",
-        "mmr": 1500,
-        "wins": 0,
+        "mmr": 1516,
+        "wins": 1,
         "losses": 0
     },
     "303307327459688449": {
@@ -37,57 +37,57 @@
     "588805520471752725": {
         "name": "R\u00e4cher",
         "avatar": "f2f25a00690e1d7b1099d34ee134e74a",
-        "mmr": 1500,
-        "wins": 0,
+        "mmr": 1516,
+        "wins": 1,
         "losses": 0
     },
     "224296396868681728": {
         "name": "Blondie",
         "avatar": "376e40f2bc999a2a4dec97a6fb8a3cd2",
-        "mmr": 1500,
-        "wins": 0,
+        "mmr": 1516,
+        "wins": 1,
         "losses": 0
     },
     "388026268383182860": {
         "name": "Jimbei",
         "avatar": "2be5b502e00e679366c9e61c977256a7",
-        "mmr": 1500,
-        "wins": 0,
+        "mmr": 1516,
+        "wins": 1,
         "losses": 0
     },
     "218902060790317056": {
         "name": "Darkbringher",
         "avatar": "f3abbf80f1c66fc161bf5db895f91e8b",
-        "mmr": 1500,
+        "mmr": 1484,
         "wins": 0,
-        "losses": 0
+        "losses": 1
     },
     "473678747363442708": {
         "name": "Maii",
         "avatar": "6eabbbd2a7e2738f00a3fa79b9376249",
-        "mmr": 1500,
+        "mmr": 1484,
         "wins": 0,
-        "losses": 0
+        "losses": 1
     },
     "563921986913304577": {
         "name": "dobahkin",
         "avatar": "95851b7a233e8360c3e04bf4a782139d",
-        "mmr": 1500,
+        "mmr": 1484,
         "wins": 0,
-        "losses": 0
+        "losses": 1
     },
     "613553663558025266": {
         "name": "naracamus",
         "avatar": "b6ceb2c0a34cef74d667ca285bfee17b",
-        "mmr": 1500,
+        "mmr": 1484,
         "wins": 0,
-        "losses": 0
+        "losses": 1
     },
     "817766778792181802": {
         "name": "Clari",
         "avatar": "ac158f3f203115daed778c8edf77d875",
-        "mmr": 1500,
+        "mmr": 1484,
         "wins": 0,
-        "losses": 0
+        "losses": 1
     }
 }
